@@ -1,0 +1,26 @@
+/* Keep the large screenshots in one horizontal row at every width. */
+.feature-track {
+  grid-template-columns: none;
+  grid-auto-columns: min(82%, 590px);
+  scroll-padding-inline-start: 4px;
+}
+
+.track-controls button[aria-disabled="true"] {
+  opacity: .45;
+  cursor: default;
+}
+
+.gear-extra summary {
+  min-height: 44px;
+  align-content: center;
+}
+.gear-extra summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .feature-track {
+    grid-auto-columns: 92%;
+  }
+}
